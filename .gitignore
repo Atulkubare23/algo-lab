@@ -1,0 +1,4 @@
+build/
+*.itch
+mm_paths.csv
+.vscode/
